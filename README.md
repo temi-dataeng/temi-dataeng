@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Temitope Odumade 👋</h1>
+<h1 align="center">Hi, I'm Temitope Odumade</h1>
 
 <h3 align="center">Aspiring Data Engineer | Economics Graduate | Technology Enthusiast</h3>
 
@@ -8,7 +8,7 @@
 
 ---
 
-### 👨🏽‍💻 About Me
+### About Me
 
 I'm Temitope, an Economics graduate transitioning into Data Engineering.
 
@@ -18,7 +18,7 @@ My background in Economics, administration, operations, and hospitality has shap
 
 I'm currently focused on developing my technical foundation through continuous learning, hands-on practice, and personal projects.
 
-### 🛠️ Technologies & Tools
+### Technologies & Tools
 
 <p>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
@@ -29,7 +29,7 @@ I'm currently focused on developing my technical foundation through continuous l
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 </p>
 
-### 🌱 Currently Learning
+### Currently Learning
 
 - SQL and relational databases.
 - Python programming.
@@ -38,7 +38,7 @@ I'm currently focused on developing my technical foundation through continuous l
 - Data pipelines and ETL processes.
 - Cloud technologies and data infrastructure.
 
-### 🎯 My Learning Goals
+### My Learning Goals
 
 - Build a strong foundation in Data Engineering.
 - Develop practical projects using real-world datasets.
@@ -46,11 +46,11 @@ I'm currently focused on developing my technical foundation through continuous l
 - Explore cloud-based data solutions.
 - Eventually explore AI-driven data engineering applications.
 
-### 📂 Featured Projects
+### Featured Projects
 
 I'm currently building my technical portfolio. This section will grow as I complete practical projects and document my progress.
 
-### 💡 Areas of Interest
+### Areas of Interest
 
 - Data Engineering
 - Artificial Intelligence
@@ -59,7 +59,7 @@ I'm currently building my technical portfolio. This section will grow as I compl
 - Business Intelligence
 - Hospitality Technology
 
-### 🤝 Let's Connect
+### Let's Connect
 
 I'm open to connecting with fellow learners, developers, mentors, and professionals in the technology and data space.
 
@@ -74,17 +74,3 @@ I'm open to connecting with fellow learners, developers, mentors, and profession
 <p align="center">
   <i>Learning consistently. Building practically. Growing intentionally.</i>
 </p>
-<!--
-**temi-dataeng/temi-dataeng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
