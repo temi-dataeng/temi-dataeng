@@ -8,14 +8,14 @@ With an academic background in Economics and experience in administration, opera
 
 I'm currently building my technical foundation and documenting my learning journey through practical exercises and projects.
 
-### 🛠️ Technologies & Tools
+### Technologies & Tools
 
 - SQL
 - Linux
 - Microsoft Excel
 - Python *(learning)*
 
-### 🌱 What I'm Currently Working On
+### What I'm Currently Working On
 
 - Strengthening my SQL and database management skills.
 - Developing my Python programming skills.
@@ -23,11 +23,11 @@ I'm currently building my technical foundation and documenting my learning journ
 - Exploring data pipelines, ETL processes, and cloud technologies.
 - Building practical projects to strengthen my technical portfolio.
 
-### 🎯 My Goal
+### My Goal
 
 To become a skilled Data Engineer with an interest in AI-driven data solutions and applications within the hospitality and business sectors.
 
-### 📌 A Little About Me
+### A Little About Me
 
 - 🎓 Economics graduate.
 - 💻 Transitioning into a technical career.
