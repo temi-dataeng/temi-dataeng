@@ -1,45 +1,79 @@
-# Hi, I'm Temitope Odumade 👋
+<h1 align="center">Hi, I'm Temitope Odumade 👋</h1>
 
-### Aspiring Data Engineer | Economics Graduate | Lifelong Learner
+<h3 align="center">Aspiring Data Engineer | Economics Graduate | Technology Enthusiast</h3>
 
-I'm transitioning into the world of Data Engineering, exploring how data is collected, processed, transformed, and used to solve real-world problems.
+<p align="center">
+  Exploring the world of data, building technical skills, and turning curiosity into practical solutions.
+</p>
 
-With an academic background in Economics and experience in administration, operations, and hospitality, I'm particularly interested in how data and technology can improve business processes and decision-making.
+---
 
-I'm currently building my technical foundation and documenting my learning journey through practical exercises and projects.
+### 👨🏽‍💻 About Me
 
-### Technologies & Tools
+I'm Temitope, an Economics graduate transitioning into Data Engineering.
 
-- SQL
-- Linux
-- Microsoft Excel
-- Python *(learning)*
+I'm interested in understanding how data moves, how systems process information, and how technology can transform the way businesses operate.
 
-### What I'm Currently Working On
+My background in Economics, administration, operations, and hospitality has shaped my interest in using data to solve practical business problems.
 
-- Strengthening my SQL and database management skills.
-- Developing my Python programming skills.
-- Learning the fundamentals of Data Engineering.
-- Exploring data pipelines, ETL processes, and cloud technologies.
-- Building practical projects to strengthen my technical portfolio.
+I'm currently focused on developing my technical foundation through continuous learning, hands-on practice, and personal projects.
 
-### My Goal
+### 🛠️ Technologies & Tools
 
-To become a skilled Data Engineer with an interest in AI-driven data solutions and applications within the hospitality and business sectors.
+<p>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+</p>
 
-### A Little About Me
+### 🌱 Currently Learning
 
-- 🎓 Economics graduate.
-- 💻 Transitioning into a technical career.
-- 📊 Interested in data, technology, and business intelligence.
-- 📚 Always learning and exploring new possibilities.
-- 🚀 Believer in learning by building.
+- SQL and relational databases.
+- Python programming.
+- Linux and command-line operations.
+- Data engineering fundamentals.
+- Data pipelines and ETL processes.
+- Cloud technologies and data infrastructure.
 
-### Let's Connect
+### 🎯 My Learning Goals
 
-I'm open to connecting with fellow learners, developers, mentors, and professionals in the data and technology space.
+- Build a strong foundation in Data Engineering.
+- Develop practical projects using real-world datasets.
+- Understand database systems and data architecture.
+- Explore cloud-based data solutions.
+- Eventually explore AI-driven data engineering applications.
 
-Thanks for visiting my profile!
+### 📂 Featured Projects
+
+I'm currently building my technical portfolio. This section will grow as I complete practical projects and document my progress.
+
+### 💡 Areas of Interest
+
+- Data Engineering
+- Artificial Intelligence
+- Cloud Computing
+- Data Analytics
+- Business Intelligence
+- Hospitality Technology
+
+### 🤝 Let's Connect
+
+I'm open to connecting with fellow learners, developers, mentors, and professionals in the technology and data space.
+
+<p>
+  <a href="https://www.linkedin.com/in/temitope-odumade-467301268">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Learning consistently. Building practically. Growing intentionally.</i>
+</p>
 <!--
 **temi-dataeng/temi-dataeng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
